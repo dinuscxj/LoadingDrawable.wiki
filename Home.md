@@ -1,1 +1,1 @@
-Welcome to the LoadingDrawable wiki!
+Waitting
