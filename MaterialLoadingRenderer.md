@@ -10,10 +10,10 @@ LoadingRenderer loadingRenderer = new MaterialLoadingRenderer.Builder(this)
         .build();    
 ```
 ### setWidth
-public Builder setWidth(int width) <br/>
+public Builder setWidth(int width) <br/><br/>
 Sets the width of the LoadingDrawable which applys the LoadingRenderer.
 ### setHeight
-public Builder setHeight(int height) <br/>
+public Builder setHeight(int height) <br/><br/>
 Sets the height of the LoadingDrawable which applys the LoadingRenderer.
 ### setStrokeWidth
 public Builder setStrokeWidth(int strokeWidth)
