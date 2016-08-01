@@ -1,5 +1,5 @@
 This page shows the builder you can use to create the MaterialLoadingRenderer. <br/>
-E.g:
+Example:
 ```java
 LoadingRenderer loadingRenderer = new MaterialLoadingRenderer.Builder(this)
         .setWidth((int) DensityUtil.dip2px(this, 50))
