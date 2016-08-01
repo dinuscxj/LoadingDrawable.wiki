@@ -1,4 +1,4 @@
-Builder class for MaterialLoadingRenderer objects. Provides a convenient way to set the various fields of a MaterialLoadingRenderer <br/>
+Builder class for MaterialLoadingRenderer objects. Provides a convenient way to set the various fields of a MaterialLoadingRenderer. <br/>
 Example:
 ```java
 LoadingRenderer loadingRenderer = new MaterialLoadingRenderer.Builder(this)
