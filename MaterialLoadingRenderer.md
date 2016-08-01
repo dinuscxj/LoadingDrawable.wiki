@@ -22,9 +22,9 @@ public Builder setStrokeWidth(int strokeWidth) <br/><br/>
 Sets the stroke width of the progress spinner in pixels.
 
 ### setCenterRadius
-public Builder setCenterRadius(int centerRadius)<br/><br/>
+public Builder setCenterRadius(int centerRadius) <br/><br/>
 Sets the inner radius in px of the circle the progress spinner arc traces.
 
 ### setColors
-public Builder setColors(int[] colors)
+public Builder setColors(int[] colors) <br/><br/>
 Sets the colors the progress spinner alternates between.
