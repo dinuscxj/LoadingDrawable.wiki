@@ -11,15 +11,20 @@ LoadingRenderer loadingRenderer = new MaterialLoadingRenderer.Builder(this)
 ```
 ### setWidth
 public Builder setWidth(int width) <br/><br/>
-Sets the width of the LoadingDrawable which applys the LoadingRenderer.
+Sets the width in px of the LoadingDrawable which apply this LoadingRenderer.
+
 ### setHeight
 public Builder setHeight(int height) <br/><br/>
-Sets the height of the LoadingDrawable which applys the LoadingRenderer.
+Sets the height in px of the LoadingDrawable which apply this LoadingRenderer.
+
 ### setStrokeWidth
-public Builder setStrokeWidth(int strokeWidth)
+public Builder setStrokeWidth(int strokeWidth) <br/><br/>
+Sets the stroke width of the progress spinner in pixels.
 
 ### setCenterRadius
-public Builder setCenterRadius(int centerRadius)
+public Builder setCenterRadius(int centerRadius)<br/><br/>
+Sets the inner radius in px of the circle the progress spinner arc traces.
 
 ### setColors
 public Builder setColors(int[] colors)
+Sets the colors the progress spinner alternates between.
