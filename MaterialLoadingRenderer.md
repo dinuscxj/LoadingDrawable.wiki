@@ -9,3 +9,17 @@ LoadingRenderer loadingRenderer = new MaterialLoadingRenderer.Builder(this)
         .setColors(new int[]{Color.GRAY, Color.RED, Color.GREEN})
         .build();    
 ```
+### setWidth
+public Builder setWidth(int width)
+
+### setHeight
+public Builder setHeight(int height)
+
+### setStrokeWidth
+public Builder setStrokeWidth(int strokeWidth)
+
+### setCenterRadius
+public Builder setCenterRadius(int centerRadius)
+
+### setColors
+public Builder setColors(int[] colors)
