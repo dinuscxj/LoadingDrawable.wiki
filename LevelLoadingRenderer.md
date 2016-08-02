@@ -25,6 +25,10 @@ Sets the stroke width of the progress spinner in pixels.
 public Builder setCenterRadius(int centerRadius) <br/><br/>
 Sets the inner radius in px of the circle the progress spinner arc traces.
 
-### setColors
-public Builder setColors(int[] colors) <br/><br/>
-Sets the colors the progress spinner alternates between.
+### setLevelColors
+public Builder setLevelColors(int[] colors) <br/><br/>
+Sets the colors the progress spinner levels between, @param colors must be an array of three integers.
+
+### setLevelColor
+public Builder setLevelColor(int color) <br/><br/>
+Sets the colors the progress spinner levels between. @param color will be spilt into an array of three integers by its transparency were changed to the original 1/3, 2/3 and 3/3, and then call the method setLevelColors(int[] colors).
