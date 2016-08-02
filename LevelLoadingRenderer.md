@@ -6,7 +6,8 @@ LoadingRenderer loadingRenderer = new LevelLoadingRenderer.Builder(this)
         .setHeight((int) DensityUtil.dip2px(this, 50))
         .setCenterRadius((int) DensityUtil.dip2px(this, 10))
         .setStrokeWidth((int) DensityUtil.dip2px(this, 4))
-        .setColors(new int[]{Color.GRAY, Color.RED, Color.GREEN})
+        .setLevelColors(new int[]{Color.GRAY, Color.RED, Color.GREEN})
+        .setLevelColor(Color.GREEN)
         .build();    
 ```
 ### setWidth
