@@ -1,8 +1,8 @@
 LoadingDrawable is a cool animation loading library. The project uses the strategy mode, 
 LoadingRenderer responsible for the relevant measurements and draw.
 
-### Support Builder(now)
-[MaterialLoadingRenderer] (https://github.com/dinuscxj/LoadingDrawable/wiki/MaterialLoadingRenderer)
+### Support Builder (now)
+[MaterialLoadingRenderer] (https://github.com/dinuscxj/LoadingDrawable/wiki/MaterialLoadingRenderer) 
 [LevelLoadingRenderer] (https://github.com/dinuscxj/LoadingDrawable/wiki/LevelLoadingRenderer)
 
 ### LoadingDrawable is Lightweight and Efficiency
