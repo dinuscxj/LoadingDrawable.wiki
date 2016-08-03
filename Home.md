@@ -19,3 +19,20 @@ The following content show a brief overview of LoadingDrawable
 LoadingRenderer is the core
 * LoadingRenderer only can be created by their builder. 
 
+
+## Usage
+ Define the `LoadingView` in XML and specify the LoadingRenderer style:
+ ```xml
+ <app.dinus.com.loadingdrawable.LoadingView
+    android:id="@+id/level_view"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:background="#fff1c02e"
+    app:loading_renderer="LevelLoadingRenderer"/>
+  ```
+ Or specify the LoadingRenderer style in Java
+ ```java
+ ***LoadingRenderer.Builder builder = new ***LoadingRenderer.Builder(context);
+ LoadingView.setLoadingRenderer(builder.build());
+ ```
