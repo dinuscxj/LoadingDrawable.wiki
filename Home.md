@@ -8,6 +8,10 @@ LoadingDrawable tries to be very lightweight and Efficiency. Unlike a View, Load
 ### LoadingDrawable Libraries
 
 The following content show a brief overview of LoadingDrawable
+* It extends Drawable and implement the interface Animatable
+* it uses policy mode (Strategy)
+* It can be used as the background of View or content of ImageView
+* It's constructor must be passed a LoadingRenderer
 * It can be used as the background of View or content of ImageView
 * LoadingView(extends ImageView) easy to use with LoadingRenderer. E.g: mLoadingView.setLoadingRenderer(loadingRenderer)
 * If the LoadingView can't meet your requirements, you might need to refer to the LoadingView customize the View you need
