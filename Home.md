@@ -44,6 +44,15 @@ LoadingRenderer is the core
  ```java
  ***LoadingRenderer.Builder builder = new ***LoadingRenderer.Builder(context);
  LoadingDrawable drawable = new LoadingDrawable(builder.build());
+ View.setBackgroundDrawable(drawable); 
+ //you need start animation
+ drawable.start()
+ //you also need stop animation
+ drawable.stop()
+ ```
+ ```java
+ ***LoadingRenderer.Builder builder = new ***LoadingRenderer.Builder(context);
+ LoadingDrawable drawable = new LoadingDrawable(builder.build());
  ImageView.setImageDrawable(drawable); 
  //you need start animation
  drawable.start()
