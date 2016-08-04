@@ -40,4 +40,13 @@ LoadingRenderer is the core
  ***LoadingRenderer.Builder builder = new ***LoadingRenderer.Builder(context);
  LoadingView.setLoadingRenderer(builder.build());
  ```
-Besides `LoadingDrawable` can be used as the background of `View` and the image drawable of `ImageView`
+ Besides `LoadingDrawable` can be used as the background of `View` and the image drawable of `ImageView`
+ ```java
+ ***LoadingRenderer.Builder builder = new ***LoadingRenderer.Builder(context);
+ LoadingDrawable drawable = new LoadingDrawable(builder.build());
+ ImageView.setImageDrawable(drawable); 
+ //you need start animation
+ drawable.start()
+ //you also need stop animation
+ drawable.stop()
+ ```
