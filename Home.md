@@ -2,7 +2,9 @@
 `LoadingRenderer` responsible for the relevant measurements and draw.
 
 ### Support Builder (now)
-[MaterialLoadingRenderer] (https://github.com/dinuscxj/LoadingDrawable/wiki/MaterialLoadingRenderer) 
+[WhorlLoadingRenderer] (https://github.com/dinuscxj/LoadingDrawable/wiki/WhorlLoadingRenderer) 
+[MaterialLoadingRenderer] (https://github.com/dinuscxj/LoadingDrawable/wiki/MaterialLoadingRenderer)
+[GearLoadingRenderer] (https://github.com/dinuscxj/LoadingDrawable/wiki/GearLoadingRenderer)
 [LevelLoadingRenderer] (https://github.com/dinuscxj/LoadingDrawable/wiki/LevelLoadingRenderer)
 
 ### LoadingDrawable is Lightweight and Efficiency
