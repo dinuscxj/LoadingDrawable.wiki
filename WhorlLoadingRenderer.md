@@ -30,6 +30,6 @@ Sets the inner radius in px of the circle the progress spinner arc traces.
 public `Builder` setDuration(int duration) <br/><br/>
 The length of the animation, in milliseconds. If this value is negative or zero will be ignored.
 
-### setColor
-public `Builder` setColor(int color) <br/><br/>
-Sets the color of the progress spinner. If this value is zero will be ignored.
+### setColors
+public `Builder` setColors(int colors) <br/><br/>
+Sets the colors the progress spinner nest between.
