@@ -58,4 +58,4 @@ The following content show a brief overview of `LoadingDrawable`
  //you also need stop animation
  drawable.stop()
  ```
- If the `LoadingView` can't meet your requirements, you might need to refer to the LoadingView customize the View         you need
+ If the `LoadingView` can't meet your requirements, you might need to refer to the `LoadingView` customize the `View` you need
