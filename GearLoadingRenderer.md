@@ -11,12 +11,12 @@ LoadingRenderer loadingRenderer = new GearLoadingRenderer.Builder(this)
         .build();   
 ```
 ### setWidth
-public Builder setWidth(int width) <br/><br/>
-Sets the width in px of the LoadingDrawable which apply this LoadingRenderer.
+public `Builder` setWidth(int width) <br/><br/>
+Sets the width in px of the `LoadingDrawable` which apply this `LoadingRenderer`.
 
 ### setHeight
-public Builder setHeight(int height) <br/><br/>
-Sets the height in px of the LoadingDrawable which apply this LoadingRenderer.
+public `Builder` setHeight(int height) <br/><br/>
+Sets the height in px of the `LoadingDrawable` which apply this `LoadingRenderer`.
 
 ### setStrokeWidth
 public Builder setStrokeWidth(int strokeWidth) <br/><br/>
@@ -32,4 +32,4 @@ The length of the animation, in milliseconds. If this value is negative or zero 
 
 ### setColor
 public Builder setColor(int color) <br/><br/>
-Sets the colors the progress spinner levels between, @param colors must be an array of three integers.
+Sets the color of the progress spinner. If this value is zero will be ignored.
