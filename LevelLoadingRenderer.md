@@ -36,4 +36,4 @@ Sets the colors the progress spinner levels between, @param colors must be an ar
 
 ### setLevelColor
 public `Builder` setLevelColor(int color) <br/><br/>
-Sets the colors the progress spinner levels between. @param color will be spilt into an array of three integers by its transparency were changed to the original 1/3, 2/3 and 3/3, and then call the method setLevelColors(int[] colors).
+Sets the colors the progress spinner levels between. @param color will be spilt into an array of three integers by its transparency were changed to the original 1/3, 2/3 and 3/3, and then call the method `setLevelColors(int[] colors)`.
