@@ -7,7 +7,7 @@ LoadingRenderer loadingRenderer = new WhorlLoadingRenderer.Builder(this)
         .setCenterRadius((int) DensityUtil.dip2px(this, 10))
         .setStrokeWidth((int) DensityUtil.dip2px(this, 4))
         .setDuration(1333)
-        .setColor(Color.GREEN)
+        .setColors(new int[]{Color.GREEN, Color.RED, Color.GRAY})
         .build();   
 ```
 ### setWidth
