@@ -1,4 +1,4 @@
-LoadingDrawable is a cool animation loading library. The project uses the strategy mode, 
+`LoadingDrawable` is a cool animation loading library. The project uses the strategy mode, 
 `LoadingRenderer` responsible for the relevant measurements and draw.
 
 ### Support Builder (now)
