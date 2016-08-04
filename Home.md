@@ -25,7 +25,7 @@ LoadingRenderer is the core
 
 
 ## Usage
- Define the `LoadingView` in XML and specify the LoadingRenderer style:
+ Define the `LoadingView` in XML and specify the `LoadingRenderer` style:
  ```xml
  <app.dinus.com.loadingdrawable.LoadingView
     android:id="@+id/level_view"
@@ -35,8 +35,9 @@ LoadingRenderer is the core
     android:background="#fff1c02e"
     app:loading_renderer="LevelLoadingRenderer"/>
   ```
- Or specify the LoadingRenderer style in Java
+ Or specify the `LoadingRenderer` style in Java
  ```java
  ***LoadingRenderer.Builder builder = new ***LoadingRenderer.Builder(context);
  LoadingView.setLoadingRenderer(builder.build());
  ```
+Besides `LoadingDrawable` can be used as the background of `View` and the image drawable of `ImageView`
