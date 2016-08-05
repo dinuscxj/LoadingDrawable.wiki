@@ -35,9 +35,9 @@ public `Builder` setColor(int color) <br/><br/>
 Sets the color of the progress spinner. If this value is zero will be ignored.
 
 ### setGearCount
-public `Builder` setGearCount(int gearCount)
+public `Builder` setGearCount(int gearCount) <br/><br/>
 Sets the count of the progress spinner. If this value is negative or zero will be ignored
 
 ### setGearSwipeDegrees
-public `Builder` setGearSwipeDegrees(int gearSwipeDegrees) 
+public `Builder` setGearSwipeDegrees(int gearSwipeDegrees) <br/><br/>
 Sets the max swipe angles of the progress spinner. If this value is negative or zero will be ignored
