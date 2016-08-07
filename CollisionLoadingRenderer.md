@@ -27,8 +27,8 @@ The length of the animation, in milliseconds. If this value is negative or zero 
 ### setOvalHeight
 public Builder setOvalHeight(int ovalHeight) <br/><br/>
 
-### setBallRadius
-public Builder setBallRadius(float ballRadius) <br/><br/>
+### setOvalVerticalRadius
+public Builder setOvalVerticalRadius(float ballRadius) <br/><br/>
 
 ### setBallMoveXOffsets
 public Builder setBallMoveXOffsets(float ballMoveXOffsets) <br/><br/>
