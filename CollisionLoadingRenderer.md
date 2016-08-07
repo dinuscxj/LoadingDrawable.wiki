@@ -1,1 +1,43 @@
-Waitting
+`Builder` class for `CollisionLoadingRenderer` objects. Provides a convenient way to set the various fields of a `CollisionLoadingRenderer`. <br/>
+Example:
+```java
+LoadingRenderer loadingRenderer = new CollisionLoadingRenderer.Builder(this)
+        .setWidth((int) DensityUtil.dip2px(this, 150))
+        .setHeight((int) DensityUtil.dip2px(this, 40))
+        .setColors(new int[] {Color.GRAY, Color.CYAN})
+        .setBallRadius(DensityUtil.dip2px(this, 10))
+        .setBallCount(5)
+        .setBallMoveXOffsets(DensityUtil.dip2px(this, 20))
+        .setBallQuadCoefficient(0.04f)
+        .setDuration(4000)
+        .build();
+```
+### setWidth
+public `Builder` setWidth(int width) <br/><br/>
+Sets the width in px of the `LoadingDrawable` which apply this `LoadingRenderer`.
+
+### setHeight
+public `Builder` setHeight(int height) <br/><br/>
+Sets the height in px of the `LoadingDrawable` which apply this `LoadingRenderer`.
+
+### setDuration
+public `Builder` setDuration(int duration) <br/><br/>
+The length of the animation, in milliseconds. If this value is negative or zero will be ignored.
+
+### setOvalHeight
+public Builder setOvalHeight(int ovalHeight) <br/><br/>
+
+### setBallRadius
+public Builder setBallRadius(float ballRadius) <br/><br/>
+
+### setBallMoveXOffsets
+public Builder setBallMoveXOffsets(float ballMoveXOffsets) <br/><br/>
+
+### setBallQuadCoefficient
+public Builder setBallQuadCoefficient(float ballQuadCoefficient) <br/><br/>
+
+### setBallCount
+public Builder setBallCount(int ballCount) <br/><br/>
+
+### setColors
+public Builder setColors(int[] colors) <br/><br/>
