@@ -25,7 +25,7 @@ The following content show a brief overview of `LoadingDrawable`
 * `LoadingRenderer` only can be created by their `Builder`. 
 
 
-## Usage
+## How to use
  Define the `LoadingView` in XML and specify the `LoadingRenderer` style:
  ```xml
  <app.dinus.com.loadingdrawable.LoadingView
