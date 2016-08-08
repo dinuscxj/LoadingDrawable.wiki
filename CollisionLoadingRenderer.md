@@ -26,16 +26,20 @@ The length of the animation, in milliseconds. If this value is negative or zero 
 
 ### setOvalVerticalRadius
 public `Builder` setOvalVerticalRadius(float ballRadius) <br/><br/>
-Sets the radius of the bottom oval in the vertical direction. Besides, in the horizontal direction, the radius of the bottom oval always equals the radius of the ball.
+Sets the radius of the bottom oval in the vertical direction. Besides, in the horizontal direction, the radius of the bottom oval always equals the radius of the ball. If this value is negative or zero will be ignored.
 
 ### setBallMoveXOffsets
 public `Builder` setBallMoveXOffsets(float ballMoveXOffsets) <br/><br/>
+The animation parabola of the both side ball is y = ax^2, this value represents the maximum value of the x-axis direction. If this value is negative or zero will be ignored.
 
 ### setBallQuadCoefficient
 public Builder setBallQuadCoefficient(float ballQuadCoefficient) <br/><br/>
+The animation parabola of the both side ball is y = ax^2, this value represents the quadratic coefficient a. If this value is negative or zero will be ignored. 
 
 ### setBallCount
 public Builder setBallCount(int ballCount) <br/><br/>
+Sets the count of these balls. if this value is negative or zero will be ignored. 
 
 ### setColors
 public Builder setColors(int[] colors) <br/><br/>
+Sets the colors these balls gradient between, @param colors must be an array of two integers. if this value is null will be ignored. 
