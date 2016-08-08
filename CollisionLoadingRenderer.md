@@ -24,11 +24,10 @@ Sets the height in px of the `LoadingDrawable` which apply this `LoadingRenderer
 public `Builder` setDuration(int duration) <br/><br/>
 The length of the animation, in milliseconds. If this value is negative or zero will be ignored.
 
-### setOvalHeight
-public Builder setOvalHeight(int ovalHeight) <br/><br/>
 
 ### setOvalVerticalRadius
 public Builder setOvalVerticalRadius(float ballRadius) <br/><br/>
+Sets the radius of the bottom oval in the vertical direction. Besides, in the horizontal direction, the radius of the bottom oval always equals the radius of the ball.
 
 ### setBallMoveXOffsets
 public Builder setBallMoveXOffsets(float ballMoveXOffsets) <br/><br/>
