@@ -4,12 +4,12 @@ Example:
 LoadingRenderer loadingRenderer = new SwapLoadingRenderer.Builder(this)
         .setWidth((int) DensityUtil.dip2px(this, 150))
         .setHeight((int) DensityUtil.dip2px(this, 40))
-        .setColors(new int[] {Color.GRAY, Color.CYAN})
-        .setBallRadius(DensityUtil.dip2px(this, 10))
-        .setBallCount(5)
-        .setBallMoveXOffsets(DensityUtil.dip2px(this, 20))
-        .setBallQuadCoefficient(0.04f)
+        .setBallRadius((int) DensityUtil.dip2px(this, 10))
+        .setBallInterval((int) DensityUtil.dip2px(this, 3))
+        .setStrokeWidth((int) DensityUtil.dip2px(this, 1))
+        .setColor(Color.CYAN)
         .setDuration(4000)
+        .setBallCount(3)
         .build();
 ```
 ### setWidth
