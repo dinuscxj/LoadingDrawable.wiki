@@ -26,15 +26,15 @@ The length of the animation, in milliseconds. If this value is negative or zero 
 
 ### setStrokeWidth
 public `Builder` setStrokeWidth(int strokeWidth) <br/><br/>
-Sets the stroke width of these hollow rings. If this value is negative or zero will be ignored. 
+Sets the stroke width in px of these hollow rings. If this value is negative or zero will be ignored. 
 
 ### setBallRadius
 public `Builder` setBallRadius(int ballRadius) <br/><br/>
-Sets the radius of these balls. If this value is negative or zero will be ignored. 
+Sets the radius in px of these balls. If this value is negative or zero will be ignored. 
 
 ### setBallInterval
 public `Builder` setBallInterval(int ballInterval) <br/><br/>
-Sets the distance between these balls. If this value is negative or zero will be ignored. 
+Sets the distance in px of between these balls. If this value is negative or zero will be ignored. 
 
 ### setBallCount
 public `Builder` setBallCount(int ballCount) <br/><br/>
