@@ -2,6 +2,7 @@
 `LoadingRenderer` responsible for the relevant measurements and draw.
 
 ### Support Builder (now)
+[SwapLoadingRenderer] (https://github.com/dinuscxj/LoadingDrawable/wiki/SwapLoadingRenderer) 
 [CollisionLoadingRenderer] (https://github.com/dinuscxj/LoadingDrawable/wiki/CollisionLoadingRenderer) 
 [WhorlLoadingRenderer] (https://github.com/dinuscxj/LoadingDrawable/wiki/WhorlLoadingRenderer) 
 [MaterialLoadingRenderer] (https://github.com/dinuscxj/LoadingDrawable/wiki/MaterialLoadingRenderer)
